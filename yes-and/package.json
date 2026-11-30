@@ -1,0 +1,5 @@
+{
+  "name": "yes-and-writing-room",
+  "private": true,
+  "scripts": { "start": "node server.js" }
+}
