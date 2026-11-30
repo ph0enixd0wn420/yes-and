@@ -1,5 +1,10 @@
 {
   "name": "yes-and-writing-room",
   "private": true,
-  "scripts": { "start": "node server.js" }
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "pg": "^8.23.1"
+  }
 }
